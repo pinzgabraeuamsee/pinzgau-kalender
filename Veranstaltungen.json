@@ -1,12 +1,12 @@
 {
   "zeitraum": {
-    "von": "2026-11-28",
-    "bis": "2027-05-28"
+    "von": "2026-11-29",
+    "bis": "2027-05-29"
   },
-  "datum": "2026-11-28",
+  "datum": "2026-11-29",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 598,
-  "importiert_am": "2026-11-28",
+  "anzahl": 604,
+  "importiert_am": "2026-11-29",
   "abdeckung": "166 registrierte URLs einschließlich URL-Varianten aus Bestandsdatei und ergänzender Quellenliste. 12 ohne aussagekräftigen Direktabruf. Öffentliche Übersichten, ausgewählte Gemeindelisten, explizit datierte Serien und Einzeltermine geprüft. Dynamische Kalender, Spielpläne und Social Media nur teilweise erfasst.",
   "quellen": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender",
-      "anzahl": 7,
+      "anzahl": 5,
       "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
     },
     {
@@ -31,8 +31,8 @@
     },
     {
       "url": "https://www.saalbach.com/de/events",
-      "anzahl": 189,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Explizite Beginner-Skitour-Termine und Einzeltermin geprüft."
+      "anzahl": 204,
+      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Explizite Freeride-Beginner-Termine und Einzeltermin geprüft."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events",
@@ -46,7 +46,7 @@
     },
     {
       "url": "https://www.uttendorf.com/veranstaltungen",
-      "anzahl": 2,
+      "anzahl": 1,
       "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
     },
     {
@@ -561,7 +561,7 @@
     },
     {
       "url": "https://www.hakzell.at/termine",
-      "anzahl": 1,
+      "anzahl": 0,
       "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
     },
     {
@@ -607,7 +607,7 @@
     {
       "url": "https://musikum.at/de/musikschulen/musikum-zell-am-see-saalfelden/musikum-oeffne-dich/veranstaltungen-konzerte-klassenabende",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
     },
     {
       "url": "https://www.volkshochschule.at/kurssuche/suche",
@@ -751,7 +751,7 @@
     },
     {
       "url": "https://www.fpcc.at/de/events-termine",
-      "anzahl": 10,
+      "anzahl": 9,
       "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
     },
     {
@@ -812,7 +812,7 @@
     {
       "url": "https://www.fpcc.at/de/events-termine?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
     },
     {
       "url": "https://www.congress-saalfelden.at/de/veranstaltungen-besuchen/veranstaltungskalender?utm_source=chatgpt.com",
@@ -841,142 +841,6 @@
     }
   ],
   "veranstaltungen": [
-    {
-      "titel": "Adventauftakt",
-      "beginn": null,
-      "datum": "2026-11-28",
-      "ende": null,
-      "ort": "Musikpavillon, Uttendorf",
-      "beschreibung": "",
-      "quelle": "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen",
-      "quellen": [
-        "https://www.uttendorf.com/veranstaltungen"
-      ],
-      "uhrzeit_bekannt": false
-    },
-    {
-      "titel": "Adventauftakt beim Musikpavillon",
-      "datum": "2026-11-28",
-      "beginn": null,
-      "ende": null,
-      "ort": "Uttendorf",
-      "quelle": "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen",
-      "quellen": [
-        "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": false,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Adventmarkt am Rathausplatz Saalfelden",
-      "datum": "2026-11-28",
-      "beginn": "2026-11-28T12:00:00+01:00",
-      "ende": "2026-11-28T20:00:00+01:00",
-      "ort": "Rathausplatz, Saalfelden",
-      "quelle": "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen",
-      "quellen": [
-        "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Adventmarkt in Thumersbach",
-      "ort": "Dorfplatz Thumersbach, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender"
-      ],
-      "datum": "2026-11-28",
-      "beginn": "2026-11-28T13:00:00+01:00",
-      "ende": null,
-      "beschreibung": "",
-      "uhrzeit_bekannt": true
-    },
-    {
-      "titel": "Nationalparkadvent Mittersill",
-      "datum": "2026-11-28",
-      "beginn": "2026-11-28T14:00:00+01:00",
-      "ende": "2026-11-28T21:00:00+01:00",
-      "ort": "Stadtplatz, Mittersill",
-      "quelle": "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen",
-      "quellen": [
-        "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Pfarradvent am Kirchbichl",
-      "ort": "Kirchbichl, Kaprun",
-      "quelle": "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender"
-      ],
-      "datum": "2026-11-28",
-      "beginn": "2026-11-28T14:00:00+01:00",
-      "ende": null,
-      "beschreibung": "",
-      "uhrzeit_bekannt": true
-    },
-    {
-      "titel": "Sternenadvent Markt am See",
-      "datum": "2026-11-28",
-      "beginn": "2026-11-28T14:00:00+01:00",
-      "ende": "2026-11-28T20:00:00+01:00",
-      "ort": "Stadtpark, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Zeller Sternenadvent am Stadtplatz",
-      "datum": "2026-11-28",
-      "beginn": "2026-11-28T15:00:00+01:00",
-      "ende": "2026-11-28T21:00:00+01:00",
-      "ort": "Stadtplatz, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "4. Glemmer Adventzauber",
-      "beginn": "2026-11-28T16:00:00+01:00",
-      "datum": "2026-11-28",
-      "ende": null,
-      "ort": "Liebe Heimat, Vorderglemm, Saalbach",
-      "beschreibung": "",
-      "quelle": "https://www.saalbach.com/en/events/4.glemmer-adventzauber_e_371255",
-      "quellen": [
-        "https://www.saalbach.com/de/events"
-      ],
-      "uhrzeit_bekannt": true
-    },
-    {
-      "titel": "HAK Maturaball",
-      "datum": "2026-11-28",
-      "beginn": "2026-11-28T20:30:00+01:00",
-      "ende": null,
-      "ort": "Ferry Porsche Congress Center, Zell am See",
-      "quelle": "https://www.hakzell.at/termine",
-      "quellen": [
-        "https://www.hakzell.at/termine",
-        "https://www.fpcc.at/de/events-termine"
-      ],
-      "beschreibung": "Beginn laut Schule 20:30 Uhr; das Congress Center nennt ab 20:00 Uhr.",
-      "uhrzeit_bekannt": true
-    },
     {
       "titel": "Turmblasen mit Bläsern der TMK Uttendorf",
       "datum": "2026-11-29",
@@ -2435,6 +2299,21 @@
       "kategorie": "Märkte & Brauchtum"
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2026-12-17",
+      "beginn": "2026-12-17T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Zeller Sternenadvent am Stadtplatz",
       "datum": "2026-12-17",
       "beginn": "2026-12-17T15:00:00+01:00",
@@ -3112,6 +2991,21 @@
       "kategorie": "Märkte & Brauchtum"
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2026-12-24",
+      "beginn": "2026-12-24T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Sternenadvent Markt am See",
       "datum": "2026-12-24",
       "beginn": "2026-12-24T10:00:00+01:00",
@@ -3531,6 +3425,21 @@
       "kategorie": "Märkte & Brauchtum"
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2026-12-31",
+      "beginn": "2026-12-31T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2026-12-31",
       "beginn": "2026-12-31T10:00:00+01:00",
@@ -3925,6 +3834,21 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-01-07",
+      "beginn": "2027-01-07T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2027-01-07",
       "beginn": "2027-01-07T10:00:00+01:00",
@@ -4205,6 +4129,21 @@
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-01-14",
+      "beginn": "2027-01-14T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
     },
     {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
@@ -4665,6 +4604,21 @@
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-01-21",
+      "beginn": "2027-01-21T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
     },
     {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
@@ -5182,6 +5136,21 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-01-28",
+      "beginn": "2027-01-28T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2027-01-28",
       "beginn": "2027-01-28T10:00:00+01:00",
@@ -5600,6 +5569,21 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-02-04",
+      "beginn": "2027-02-04T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2027-02-04",
       "beginn": "2027-02-04T10:00:00+01:00",
@@ -5962,6 +5946,21 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-02-11",
+      "beginn": "2027-02-11T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2027-02-11",
       "beginn": "2027-02-11T10:00:00+01:00",
@@ -6300,6 +6299,21 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-02-18",
+      "beginn": "2027-02-18T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2027-02-18",
       "beginn": "2027-02-18T10:00:00+01:00",
@@ -6584,6 +6598,21 @@
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-02-25",
+      "beginn": "2027-02-25T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
     },
     {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
@@ -7006,6 +7035,21 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-03-04",
+      "beginn": "2027-03-04T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2027-03-04",
       "beginn": "2027-03-04T10:00:00+01:00",
@@ -7287,6 +7331,21 @@
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-03-11",
+      "beginn": "2027-03-11T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
     },
     {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
@@ -7673,6 +7732,21 @@
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-03-18",
+      "beginn": "2027-03-18T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
     },
     {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
@@ -8072,6 +8146,21 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-03-25",
+      "beginn": "2027-03-25T09:00:00+01:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",
       "datum": "2027-03-25",
       "beginn": "2027-03-25T10:00:00+01:00",
@@ -8402,6 +8491,21 @@
       ],
       "beschreibung": "Veranstaltungszeitraum 31.03.–05.04.2027.",
       "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Freeride Beginner Day",
+      "datum": "2027-04-01",
+      "beginn": "2027-04-01T09:00:00+02:00",
+      "ende": null,
+      "ort": "Westgipfelbahn Talstation, Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freeride-beginner-day_e_386674",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
     },
     {
       "titel": "Geführte Schneeschuhwanderung: Reiterkogel",

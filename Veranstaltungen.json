@@ -1,13 +1,13 @@
 {
   "zeitraum": {
-    "von": "2026-11-30",
-    "bis": "2027-05-30"
+    "von": "2026-12-01",
+    "bis": "2027-06-01"
   },
-  "datum": "2026-11-30",
+  "datum": "2026-12-01",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 609,
-  "importiert_am": "2026-11-30",
-  "abdeckung": "166 registrierte URLs einschließlich URL-Varianten aus Bestandsdatei und ergänzender Quellenliste. 11 ohne aussagekräftigen Direktabruf. Öffentliche Übersichten, ausgewählte Gemeindelisten, explizit datierte Serien und Einzeltermine geprüft. Dynamische Kalender, Spielpläne und Social Media nur teilweise erfasst.",
+  "anzahl": 620,
+  "importiert_am": "2026-12-01",
+  "abdeckung": "166 registrierte URLs einschließlich URL-Varianten aus Bestandsdatei und ergänzender Quellenliste. 12 ohne aussagekräftigen Direktabruf. Öffentliche Übersichten, ausgewählte Gemeindelisten, explizit datierte Serien und Einzeltermine geprüft. Dynamische Kalender, Spielpläne und Social Media nur teilweise erfasst.",
   "quellen": [
     {
       "url": "https://wasmachma.at/bezirk/zell-am-see/events",
@@ -31,8 +31,8 @@
     },
     {
       "url": "https://www.saalbach.com/de/events",
-      "anzahl": 220,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Explizite Open-Freeride-Termine und Einzeltermin geprüft."
+      "anzahl": 231,
+      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Explizite Rammernalm-Termine und Einzeltermin geprüft."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events",
@@ -97,7 +97,7 @@
     {
       "url": "https://www.platzhirsch.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
     },
     {
       "url": "https://www.salzburg24.at/news/salzburg/pinzgau/",
@@ -2984,6 +2984,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2026-12-25",
+      "beginn": "2026-12-25T10:00:00+01:00",
+      "ende": "2026-12-25T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Sternenschifffahrt mit der MS Schmittenhöhe",
       "datum": "2026-12-25",
       "beginn": "2026-12-25T13:30:00+01:00",
@@ -3504,6 +3519,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-01-01",
+      "beginn": "2027-01-01T10:00:00+01:00",
+      "ende": "2027-01-01T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "risk’n’fun LOCALS",
       "datum": "2027-01-02",
       "beginn": null,
@@ -3829,6 +3859,21 @@
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "Anmeldung erforderlich. Mindestteilnehmerzahl 3 Personen.",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-01-08",
+      "beginn": "2027-01-08T10:00:00+01:00",
+      "ende": "2027-01-08T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
     },
@@ -4662,6 +4707,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-01-22",
+      "beginn": "2027-01-22T10:00:00+01:00",
+      "ende": "2027-01-22T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Mahan Mirarab „Unspoken“",
       "datum": "2027-01-22",
       "beginn": "2027-01-22T17:00:00+01:00",
@@ -5176,6 +5236,21 @@
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "Anmeldung erforderlich. Mindestteilnehmerzahl 3 Personen.",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-01-29",
+      "beginn": "2027-01-29T10:00:00+01:00",
+      "ende": "2027-01-29T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
     },
@@ -6007,6 +6082,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-02-12",
+      "beginn": "2027-02-12T10:00:00+01:00",
+      "ende": "2027-02-12T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "risk’n’fun Freeride Training für 16- bis 30-Jährige",
       "datum": "2027-02-13",
       "beginn": null,
@@ -6371,6 +6461,21 @@
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "Anmeldung erforderlich. Mindestteilnehmerzahl 3 Personen.",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-02-19",
+      "beginn": "2027-02-19T10:00:00+01:00",
+      "ende": "2027-02-19T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
     },
@@ -7154,6 +7259,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-03-05",
+      "beginn": "2027-03-05T10:00:00+01:00",
+      "ende": "2027-03-05T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Klavierduo Gugg",
       "datum": "2027-03-05",
       "beginn": "2027-03-05T19:30:00+01:00",
@@ -7463,6 +7583,21 @@
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "Anmeldung erforderlich. Mindestteilnehmerzahl 3 Personen.",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-03-12",
+      "beginn": "2027-03-12T10:00:00+01:00",
+      "ende": "2027-03-12T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
     },
@@ -8295,6 +8430,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-03-26",
+      "beginn": "2027-03-26T10:00:00+01:00",
+      "ende": "2027-03-26T15:30:00+01:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "White Pearl Mountain Days",
       "datum": "2027-03-27",
       "beginn": null,
@@ -8668,6 +8818,21 @@
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "Anmeldung erforderlich. Mindestteilnehmerzahl 3 Personen.",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
+      "titel": "Kostenlos geführte Wanderung: Rammernalm",
+      "datum": "2027-04-02",
+      "beginn": "2027-04-02T10:00:00+02:00",
+      "ende": "2027-04-02T15:30:00+02:00",
+      "ort": "Schattberg X-Press Talstation, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+      "quellen": [
+        "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rammernalm_e_386759",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
     },

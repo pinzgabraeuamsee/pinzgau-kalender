@@ -1,13 +1,13 @@
 {
   "zeitraum": {
-    "von": "2026-12-01",
-    "bis": "2027-06-01"
+    "von": "2026-12-02",
+    "bis": "2027-06-02"
   },
-  "datum": "2026-12-01",
+  "datum": "2026-12-02",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 620,
-  "importiert_am": "2026-12-01",
-  "abdeckung": "166 registrierte URLs einschließlich URL-Varianten aus Bestandsdatei und ergänzender Quellenliste. 12 ohne aussagekräftigen Direktabruf. Öffentliche Übersichten, ausgewählte Gemeindelisten, explizit datierte Serien und Einzeltermine geprüft. Dynamische Kalender, Spielpläne und Social Media nur teilweise erfasst.",
+  "anzahl": 625,
+  "importiert_am": "2026-12-02",
+  "abdeckung": "166 registrierte URLs einschließlich URL-Varianten aus Bestandsdatei und ergänzender Quellenliste. 11 ohne aussagekräftigen Direktabruf. Öffentliche Übersichten, ausgewählte Gemeindelisten, belegte Serien und Einzeltermine geprüft. Dynamische Kalender, Spielpläne und Social Media nur teilweise erfasst.",
   "quellen": [
     {
       "url": "https://wasmachma.at/bezirk/zell-am-see/events",
@@ -31,8 +31,8 @@
     },
     {
       "url": "https://www.saalbach.com/de/events",
-      "anzahl": 231,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Explizite Rammernalm-Termine und Einzeltermin geprüft."
+      "anzahl": 237,
+      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Freestyle-Show-Night-Serie mit Datum, Uhrzeit und Ort geprüft."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events",
@@ -97,7 +97,7 @@
     {
       "url": "https://www.platzhirsch.at/",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
     },
     {
       "url": "https://www.salzburg24.at/news/salzburg/pinzgau/",
@@ -841,20 +841,6 @@
     }
   ],
   "veranstaltungen": [
-    {
-      "titel": "Dorfroass der Moapass",
-      "datum": "2026-12-01",
-      "beginn": null,
-      "ende": null,
-      "ort": "Uttendorf",
-      "quelle": "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen",
-      "quellen": [
-        "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": false,
-      "kategorie": "Märkte & Brauchtum"
-    },
     {
       "titel": "Zeller Sternenadvent am Stadtplatz",
       "datum": "2026-12-02",
@@ -5212,6 +5198,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Freestyle Show Night",
+      "datum": "2027-01-28",
+      "beginn": "2027-01-28T20:30:00+01:00",
+      "ende": "2027-01-28T21:15:00+01:00",
+      "ort": "Turmwiese, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "FAT Ice Race",
       "datum": "2027-01-29",
       "beginn": null,
@@ -5675,6 +5676,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Freestyle Show Night",
+      "datum": "2027-02-04",
+      "beginn": "2027-02-04T20:30:00+01:00",
+      "ende": "2027-02-04T21:15:00+01:00",
+      "ort": "Turmwiese, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "balloonalps",
       "datum": "2027-02-05",
       "beginn": null,
@@ -6067,6 +6083,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Freestyle Show Night",
+      "datum": "2027-02-11",
+      "beginn": "2027-02-11T20:30:00+01:00",
+      "ende": "2027-02-11T21:15:00+01:00",
+      "ort": "Turmwiese, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Snowshoe Day – Schneeschuhwandern in Saalbach",
       "datum": "2027-02-12",
       "beginn": "2027-02-12T09:00:00+01:00",
@@ -6450,6 +6481,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Freestyle Show Night",
+      "datum": "2027-02-18",
+      "beginn": "2027-02-18T20:30:00+01:00",
+      "ende": "2027-02-18T21:15:00+01:00",
+      "ort": "Turmwiese, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
       "titel": "Snowshoe Day – Schneeschuhwandern in Saalbach",
       "datum": "2027-02-19",
       "beginn": "2027-02-19T09:00:00+01:00",
@@ -6759,6 +6805,21 @@
       "quelle": "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rosswaldhuette_e_386758",
       "quellen": [
         "https://www.saalbach.com/de/events/kostenlos-gefuehrte-wanderung-rosswaldhuette_e_386758",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
+    },
+    {
+      "titel": "Freestyle Show Night",
+      "datum": "2027-02-25",
+      "beginn": "2027-02-25T20:30:00+01:00",
+      "ende": "2027-02-25T21:15:00+01:00",
+      "ort": "Turmwiese, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "",
@@ -7229,6 +7290,21 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Musik & Kultur"
+    },
+    {
+      "titel": "Freestyle Show Night",
+      "datum": "2027-03-04",
+      "beginn": "2027-03-04T20:30:00+01:00",
+      "ende": "2027-03-04T21:15:00+01:00",
+      "ort": "Turmwiese, Saalbach",
+      "quelle": "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+      "quellen": [
+        "https://www.saalbach.com/de/events/freestyle-show-night_e_1677",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Sport"
     },
     {
       "titel": "Dutchweek Zell am See–Kaprun",

@@ -1,12 +1,12 @@
 {
   "zeitraum": {
-    "von": "2026-12-02",
-    "bis": "2027-06-02"
+    "von": "2026-12-03",
+    "bis": "2027-06-03"
   },
-  "datum": "2026-12-02",
+  "datum": "2026-12-03",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 625,
-  "importiert_am": "2026-12-02",
+  "anzahl": 627,
+  "importiert_am": "2026-12-03",
   "abdeckung": "166 registrierte URLs einschließlich URL-Varianten aus Bestandsdatei und ergänzender Quellenliste. 11 ohne aussagekräftigen Direktabruf. Öffentliche Übersichten, ausgewählte Gemeindelisten, belegte Serien und Einzeltermine geprüft. Dynamische Kalender, Spielpläne und Social Media nur teilweise erfasst.",
   "quellen": [
     {
@@ -32,7 +32,7 @@
     {
       "url": "https://www.saalbach.com/de/events",
       "anzahl": 237,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Freestyle-Show-Night-Serie mit Datum, Uhrzeit und Ort geprüft."
+      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Mental-Theo-Termine mit Veranstalter und TVB abgeglichen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events",
@@ -841,20 +841,6 @@
     }
   ],
   "veranstaltungen": [
-    {
-      "titel": "Zeller Sternenadvent am Stadtplatz",
-      "datum": "2026-12-02",
-      "beginn": "2026-12-02T15:00:00+01:00",
-      "ende": "2026-12-02T21:00:00+01:00",
-      "ort": "Stadtplatz, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
     {
       "datum": "2026-12-03",
       "beginn": null,
@@ -5997,19 +5983,6 @@
       "kategorie": "Sport"
     },
     {
-      "titel": "Mental Theo live",
-      "datum": "2027-02-11",
-      "beginn": null,
-      "ende": null,
-      "ort": "Walleggalm, Saalbach Hinterglemm",
-      "quelle": "https://www.saalbach.com/de/events",
-      "quellen": [
-        "https://www.saalbach.com/de/events"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": false
-    },
-    {
       "titel": "Ski Touring Thursday",
       "datum": "2027-02-11",
       "beginn": null,
@@ -6066,6 +6039,21 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
+    },
+    {
+      "titel": "Mental Theo live",
+      "datum": "2027-02-11",
+      "beginn": "2027-02-11T12:00:00+01:00",
+      "ende": null,
+      "ort": "Walleggalm, Saalbach Hinterglemm",
+      "quelle": "https://www.walleggalm.at/mental-theo.html",
+      "quellen": [
+        "https://www.walleggalm.at/mental-theo.html",
+        "https://www.saalbach.com/en/events/mental-theo-live-at-the-walleggalm_e_386852",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Nordic Park Experience – Biathlon-Workshop",
@@ -6466,6 +6454,21 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Mental Theo live",
+      "datum": "2027-02-18",
+      "beginn": "2027-02-18T12:00:00+01:00",
+      "ende": null,
+      "ort": "Walleggalm, Saalbach Hinterglemm",
+      "quelle": "https://www.walleggalm.at/mental-theo.html",
+      "quellen": [
+        "https://www.walleggalm.at/mental-theo.html",
+        "https://www.saalbach.com/en/events/mental-theo-live-at-the-walleggalm_e_386852"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Musik & Kultur"
+    },
+    {
       "titel": "Nordic Park Experience – Biathlon-Workshop",
       "datum": "2027-02-18",
       "beginn": "2027-02-18T16:00:00+01:00",
@@ -6810,6 +6813,21 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
+    },
+    {
+      "titel": "Mental Theo live",
+      "datum": "2027-02-25",
+      "beginn": "2027-02-25T12:00:00+01:00",
+      "ende": null,
+      "ort": "Walleggalm, Saalbach Hinterglemm",
+      "quelle": "https://www.walleggalm.at/mental-theo.html",
+      "quellen": [
+        "https://www.walleggalm.at/mental-theo.html",
+        "https://www.saalbach.com/en/events/mental-theo-live-at-the-walleggalm_e_386852"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Musik & Kultur"
     },
     {
       "titel": "Freestyle Show Night",
@@ -7275,6 +7293,21 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
+    },
+    {
+      "titel": "Mental Theo live",
+      "datum": "2027-03-04",
+      "beginn": "2027-03-04T12:00:00+01:00",
+      "ende": null,
+      "ort": "Walleggalm, Saalbach Hinterglemm",
+      "quelle": "https://www.walleggalm.at/mental-theo.html",
+      "quellen": [
+        "https://www.walleggalm.at/mental-theo.html",
+        "https://www.saalbach.com/en/events/mental-theo-live-at-the-walleggalm_e_386852"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true,
+      "kategorie": "Musik & Kultur"
     },
     {
       "titel": "Petutschnig Hons – Hons im Glück",

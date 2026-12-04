@@ -1,915 +1,846 @@
 {
   "zeitraum": {
-    "von": "2026-12-03",
-    "bis": "2027-06-03"
+    "von": "2026-12-04",
+    "bis": "2027-06-04"
   },
-  "datum": "2026-12-03",
+  "datum": "2026-12-04",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 627,
-  "importiert_am": "2026-12-03",
-  "abdeckung": "166 registrierte URLs einschließlich URL-Varianten aus Bestandsdatei und ergänzender Quellenliste. 11 ohne aussagekräftigen Direktabruf. Öffentliche Übersichten, ausgewählte Gemeindelisten, belegte Serien und Einzeltermine geprüft. Dynamische Kalender, Spielpläne und Social Media nur teilweise erfasst.",
+  "anzahl": 646,
+  "importiert_am": "2026-12-04",
+  "abdeckung": "Teilprüfung am 04.12.2026 für 04.12.2026–04.06.2027. Quellenregister aus bisheriger JSON und Eingefügtes Markdown(1).md berücksichtigt: 166 unterschiedliche registrierte URLs direkt abgerufen; 11 ohne verwertbaren Textabruf. Erreichbarkeit oder Übersichtsabruf bestätigt keine vollständige Terminabdeckung. Zell am See-Kaprun: Pagination Seiten 2–56 versucht, zahlreiche Seiten nicht zugänglich; ergänzende Detailseiten und gezielte Suche. Saalbach: Jahresübersicht und Gipfeltreffen-Detail geprüft. FC Pinzgau: veröffentlichte Heimspieltermine Frühjahr 2027, ohne Uhrzeiten. Landjugend: fünf datierte Detailseiten. Nexus: aktuelle Übersicht, Folgeseite (teilweise ältere Cachefassung) und elf Detailseiten. Ergänzende öffentliche TVB-/Gemeindesuche sowie ÖEHV-Spielplan; Arena dort unbestätigt, daher keine neuen Eishockeyeinträge. Wesentliche Lücken: dynamische TVB-/Gemeinde-/Kinokalender, nicht vollständig zugängliche Pagination, Facebook, PDFs/Gottesdienstordnungen und noch nicht veröffentlichte Frühjahrsprogramme. Alle bisherigen Einträge innerhalb des Fensters ohne belegte Änderung erhalten. Keine Absagen aus Nichterwähnung abgeleitet. Keine vollständige Sechsmonatsabdeckung.",
   "quellen": [
     {
       "url": "https://wasmachma.at/bezirk/zell-am-see/events",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender",
-      "anzahl": 1,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "anzahl": 3,
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt. Seiten 2–56 abgerufen, zahlreiche Abruffehler; Vespa-Detailseite geprüft."
     },
     {
       "url": "https://www.maishofen.com/de/saalbach-zell-am-see/region-orte/veranstaltungen-in-maishofen.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.bruck-fusch.at/de/veranstaltungen/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalbach.com/de/events",
-      "anzahl": 237,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Mental-Theo-Termine mit Veranstalter und TVB abgeglichen."
+      "anzahl": 238,
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt. Jahresübersicht und Gipfeltreffen-Detailseite bis Juni geprüft."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events",
       "anzahl": 29,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.wildkogel-arena.at/de/events-aktuelles/veranstaltungen.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.uttendorf.com/veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.hochkoenig.at/de/events-highlights/veranstaltungen/top-events-und-veranstaltungen-am-hochkoenig.html",
       "anzahl": 1,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zillertalarena.com/wald-koenigsleiten/der-ort/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee.eu/Leben_Freizeit/Kultur_Freizeit/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.kaprun.gv.at/Buergerservice/Aktuelles/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.maishofen.at/Unser_Maishofen/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.bruck-grossglockner.at/Unser_Bruck/Ortsleben/Veranstaltungen/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalbach.or.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden.eu/Leben_in_Saalfelden/Veranstaltungen",
       "anzahl": 1,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.meinbezirk.at/event/pinzgau",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.platzhirsch.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.salzburg24.at/news/salzburg/pinzgau/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.sn.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.sn.at/salzburg/pinzgau/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.svh.at/pinzgauer-woche/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.weekend.at/bundesland/salzburg",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.mittersill.info/de/service/mittersiller-nachrichten.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.sbsshopping.at/sbs-journal",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.journalverlag.com/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.lohninghof.at/veranstaltungen-uebersicht/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://jeunesse.at/standorte/zell-am-see",
       "anzahl": 4,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zell-e.at/",
       "anzahl": 2,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://culturkreis.at/programm/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.maishofen.at/Theatergruppe_Maishofen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.burg-kaprun.at/events/",
       "anzahl": 2,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.museum-kaprun.at/veranstaltungen/",
       "anzahl": 1,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://kunsthausnexus.com/programm/",
-      "anzahl": 5,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "anzahl": 16,
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt. Aktuelle Liste, Folgeseite und elf Detailseiten geprüft; Folgeseite mit älterer Cachefassung."
     },
     {
       "url": "https://www.museum-saalfelden.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://vogtturm.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.freiraum-kultur-leogang.com/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.theater-ecce.com/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.cinetheatro.com/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.tauriska.at/aktuelles-2/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.festivalhohetauern.at/",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.bm-zellamsee.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.musik-kaprun.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://buergermusik-saalfelden.at/de",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.prozell.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.prozell.at/STERNENADVENT-MARKT/",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.stadtmarketing-saalfelden.at/de/Veranstaltungen-Aktionen",
       "anzahl": 2,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://pinzgau.landjugend.at/termine",
-      "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "anzahl": 5,
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt. Fünf Detailseiten Januar–Mai geprüft und übernommen."
     },
     {
       "url": "https://www.ek-zellereisbaeren.at/de/Aktuelles/Spielplan",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.alps.hockey/saison/spiele",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
-      "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "anzahl": 6,
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt. Datierten Frühjahrsspielplan geprüft, sechs Heimspiele übernommen; Uhrzeiten fehlen."
     },
     {
       "url": "https://www.fczellamsee.at/de/teams/kampfmannschaft/index.php",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/506/fc-kaprun/spielplan",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/476/sk-bruck/spielplan",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.skmfussball.training/spielplan",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/479/usc-saalbach-hinterglemm/spielplan",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.golf-zellamsee.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.brandlhof.com/golfurlaub/golfturniere/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://golf-urslautal.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://yachtclub-zell.at/RegattenUebersicht.html",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.skiclub-zellamsee.at/termine/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.skiclub-kaprun.at/de/termine/2026",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.schiklubsaalfelden.net/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.schiclub.net/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.skm.at/termine/",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://zellamsee.tennisplatz.info/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.ttc-saalfelden.at/kalender/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden-sportklub.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.kcsaalfelden.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://pfarren-zellamsee.at/zellamsee/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://pfarren-zellamsee.at/schuettdorf/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://pfarren-zellamsee.at/thumersbach/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.pfarre.kaprun.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.pfarre.kaprun.at/aktuelles/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.maishofen.at/Gottesdienstordnung",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalbach.or.at/Gottesdienstordnung",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.pfarre-bruck.at/termine/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.edsbg.at/pfarre/st-georgen-pinzgau",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.pfarre-saalfelden.at/",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.fusch.at/Unser_Fusch/Der_Ort/Religion/Gottesdienstordnungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.viehhofen.gv.at/Pfarrgemeinderat",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://pfarre-leogang.at/pfarrblatt-und-gottesdienstordnung/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.pfarre-mariaalm.at/index.php/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/terminvorschau--aktuelles",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/gottesdienste2/wann-und-wo",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/glaube--leben/gemeindebrief",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.schmitten.at/de/Events",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.kitzsteinhorn.at/de/service/news-events/events",
       "anzahl": 115,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Wochen-und-Eventprogramm",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.tonspurenamasitz.com/de",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Konzerte",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Sinne-Park",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.tonspurenamasitz.com/de/TONspur-trifft-Kulinarik",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events/almkultur",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.hochalmbahnen.at/de/winter/information/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.gletscherwelt-weissee.at/de/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.skialm-lofer.com/de/infos/veranstaltungen-lofer",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.skialm-lofer.com/de/neues-lofer-winter/die-besten-events",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.panoramabahn.at/de/top-veranstaltungen.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.panoramabahn.at/de/informationen-der-panoramabahn.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.kitzski.at/de/skigebiet-tirol/top-events-bei-kitzski-sei-dabei.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.kitzski.at/de/wandern-biken/sommer-events.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.facebook.com/prozell.at",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.facebook.com/gemeindesaalbach/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee.eu/Leben_Freizeit/Kultur_Freizeit/Vereine",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.kaprun.at/de/kaprun/vereine",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.maishofen.at/Unser_Maishofen/Vereine",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden.at/Leben_in_Saalfelden/Vereine",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.sav-theater.at/index.php?article_id=36",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.hakzell.at/termine",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.hlpzell.at/termine",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.gymzell.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.gymnasium-saalfelden.at/service/termine",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.schigymnasium.at/aktuelles",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.htlsaalfelden.at/schule/allgemeines/terminkalender",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.hblw-saalfelden.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.lfs-bruck.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.bildung-sbg.gv.at/allgemeines/termine.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://musikum.at/de/musikschulen/musikum-zell-am-see-saalfelden/musikum-oeffne-dich/veranstaltungen-konzerte-klassenabende",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.volkshochschule.at/kurssuche/suche",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.volkshochschule.at/ueber-uns/bildungsnahversorgung/pinzgau",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.salzburgerbildungswerk.at/",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.saalfelden.at/Bildungszentrum_4",
       "anzahl": 1,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://biblio-kaprun.bvoe.at/veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://bruck.dieselkino.at/programmuebersicht/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/premieren/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/kino-anders/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/mein-erster-kinobesuch/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/wochenprogramm",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/special/thermenkalender",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.nationalparkzentrum.at/de/events-tagungen/veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://zellamsee.kiwanis.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://zellamsee.kiwanis.at/clubprogramm/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://saalfelden.lions.at/de/veranstaltungen/clubtermine-oeffentlich.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://zell-am-see.lions.at/de/club/clubinformationen.html",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://kaprun.lions.at/de/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://mittersill.lions.at/de/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.mittersill.at/Lions_Flohmarkt_2026",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://pinzgau.rotaract.at/de/agenda",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://zellamsee.rotary.at/bs/organisation/about-us",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://rotary.at/de/organisation/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://zellamsee.soroptimist.at/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://rollendeherzen.at/rollende-herzen-verteilen-statt-wegwerfen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.peercenter.at/veranstaltungen.php",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://termine.blut.at/",
       "anzahl": 0,
-      "status": "Kein aussagekräftiger Direktabruf. Künftigen Bestand erhalten."
+      "status": "04.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
     },
     {
       "url": "https://www.hilfswerk.at/salzburg/news-aktivitaeten/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.fpcc.at/de/events-termine",
       "anzahl": 9,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.congress-saalfelden.at/de/veranstaltungen-besuchen/veranstaltungskalender",
       "anzahl": 7,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.brandlhof.com/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.burg-kaprun.at/veranstaltungen-events/",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/dutchweek-winter",
       "anzahl": 8,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/fat-ice-race",
       "anzahl": 2,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/balloonalps",
       "anzahl": 9,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/event/ski-golf-world-championship~11495/1809669600",
       "anzahl": 4,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/event/line-dance-alpfestival~10698",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events/yoga-festival-beats-berge_event_10609896",
       "anzahl": 4,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.elements-outdoorsports.at/de/camps",
       "anzahl": 4,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.fpcc.at/de/events-termine?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.congress-saalfelden.at/de/veranstaltungen-besuchen/veranstaltungskalender?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen. Ergänzende Suche nach datierten Gemeindelisten und Detailseiten."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.brandlhof.com/veranstaltungen/?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.nationalparkzentrum.at/de/events-tagungen/veranstaltungen?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.burg-kaprun.at/veranstaltungen-events/?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/veranstaltungskalender?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentliche Übersicht im Textabruf geprüft. Vollständigkeit offen."
+      "status": "04.12.2026: Öffentlichen Textabruf erhalten; Übersicht teilweise dynamisch oder gekürzt. Vollständigkeit des Sechsmonatsfensters nicht bestätigt."
     }
   ],
   "veranstaltungen": [
-    {
-      "datum": "2026-12-03",
-      "beginn": null,
-      "ende": null,
-      "titel": "BERGFESTival",
-      "ort": "Saalbach Hinterglemm",
-      "quelle": "https://www.saalbach.com/de/events/bergfestival_e_1644",
-      "quellen": [
-        "https://www.saalbach.com/de/events/bergfestival_e_1644"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": false,
-      "kategorie": "Musik & Kultur"
-    },
-    {
-      "titel": "Krampusrummel der Moapass",
-      "datum": "2026-12-03",
-      "beginn": null,
-      "ende": null,
-      "ort": "Uttendorf",
-      "quelle": "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen",
-      "quellen": [
-        "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": false,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Zeller Sternenadvent am Stadtplatz",
-      "datum": "2026-12-03",
-      "beginn": "2026-12-03T15:00:00+01:00",
-      "ende": "2026-12-03T21:00:00+01:00",
-      "ort": "Stadtplatz, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Sternenadvent Markt am See",
-      "datum": "2026-12-03",
-      "beginn": "2026-12-03T16:00:00+01:00",
-      "ende": "2026-12-03T20:00:00+01:00",
-      "ort": "Stadtpark, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Christkindlmarkt am Ritzensee",
-      "datum": "2026-12-03",
-      "beginn": "2026-12-03T17:00:00+01:00",
-      "ende": null,
-      "ort": "Saalfelden",
-      "quelle": "https://www.saalfelden-leogang.com/de/news-events/events/stoaberg-advent",
-      "quellen": [
-        "https://www.saalfelden-leogang.com/de/news-events/events/stoaberg-advent"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true
-    },
     {
       "datum": "2026-12-04",
       "beginn": null,
@@ -1189,6 +1120,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Brauchtum"
+    },
+    {
+      "titel": "Bandkarussell | KARL KAYZER",
+      "datum": "2026-12-05",
+      "beginn": "2026-12-05T20:00:00+01:00",
+      "ende": null,
+      "ort": "Kunsthaus Nexus, Bar, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/bandkarussell-karl-kayzer/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/bandkarussell-karl-kayzer/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
     },
     {
       "datum": "2026-12-06",
@@ -1496,6 +1441,20 @@
       "kategorie": "Märkte & Brauchtum"
     },
     {
+      "titel": "Gschnaggatheater | MAX DAS SCHNORCHELMONSTER",
+      "datum": "2026-12-09",
+      "beginn": "2026-12-09T17:00:00+01:00",
+      "ende": "2026-12-09T18:00:00+01:00",
+      "ort": "Kunsthaus Nexus, Black Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/gschnaggatheater-max-das-schnorchelmonster/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/gschnaggatheater-max-das-schnorchelmonster/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "datum": "2026-12-10",
       "beginn": null,
       "ende": null,
@@ -1564,6 +1523,20 @@
       "uhrzeit_bekannt": true
     },
     {
+      "titel": "Kinderkino | AUF DER SUCHE NACH DER WEIHNACHTSWERKSTATT",
+      "datum": "2026-12-10",
+      "beginn": "2026-12-10T17:00:00+01:00",
+      "ende": "2026-12-10T18:25:00+01:00",
+      "ort": "Kunsthaus Nexus, Black Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/kinderkino-auf-der-suche-nach-der-weihnachtswerkstatt/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/kinderkino-auf-der-suche-nach-der-weihnachtswerkstatt/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "datum": "2026-12-10",
       "beginn": "2026-12-10T19:00:00+01:00",
       "ende": null,
@@ -1603,6 +1576,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Musik & Kultur"
+    },
+    {
+      "titel": "Kino | DIE ANDERE SEITE",
+      "datum": "2026-12-10",
+      "beginn": "2026-12-10T20:00:00+01:00",
+      "ende": null,
+      "ort": "Kunsthaus Nexus, Black Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/kino-die-andere-seite/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/kino-die-andere-seite/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
     },
     {
       "datum": "2026-12-11",
@@ -1744,6 +1731,20 @@
       "kategorie": "Märkte & Brauchtum"
     },
     {
+      "titel": "Konzert | NEXUS AM THRON Markus Sepperer – ŒNM",
+      "datum": "2026-12-11",
+      "beginn": "2026-12-11T20:00:00+01:00",
+      "ende": "2026-12-11T22:00:00+01:00",
+      "ort": "Kunsthaus Nexus, White Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/konzert-nexus-am-thron-markus-sepperer-oenm/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/konzert-nexus-am-thron-markus-sepperer-oenm/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "datum": "2026-12-12",
       "beginn": null,
       "ende": null,
@@ -1868,6 +1869,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Märkte & Brauchtum"
+    },
+    {
+      "titel": "Rock’n’Roll BBQ feat. DIE BEGNADIGTEN PÄDAGOGEN",
+      "datum": "2026-12-12",
+      "beginn": "2026-12-12T18:00:00+01:00",
+      "ende": null,
+      "ort": "Kunsthaus Nexus, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/spezial-rocknroll-bbq-feat-die-begnadigten-paedagogen/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/spezial-rocknroll-bbq-feat-die-begnadigten-paedagogen/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "BBQ ab 18:00 Uhr, Konzert ab 20:00 Uhr.",
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Nik P. & Band - Happy Christmas",
@@ -3037,6 +3052,20 @@
       "uhrzeit_bekannt": true
     },
     {
+      "titel": "NEXUS CHRISTMAS CLUB",
+      "datum": "2026-12-25",
+      "beginn": "2026-12-25T21:00:00+01:00",
+      "ende": null,
+      "ort": "Kunsthaus Nexus, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/nexus-christmas-club/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/nexus-christmas-club/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "titel": "Sternenschifffahrt mit der MS Schmittenhöhe",
       "datum": "2026-12-26",
       "beginn": "2026-12-26T13:30:00+01:00",
@@ -3964,6 +3993,20 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Dok-Kino | FROST OHNE SCHNEE UND EIS",
+      "datum": "2027-01-12",
+      "beginn": "2027-01-12T20:00:00+01:00",
+      "ende": "2027-01-12T21:35:00+01:00",
+      "ort": "Kunsthaus Nexus, Black Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/dok-kino-frost-ohne-schnee-und-eis/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/dok-kino-frost-ohne-schnee-und-eis/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "titel": "Dutchweek Zell am See–Kaprun",
       "datum": "2027-01-13",
       "beginn": null,
@@ -4134,6 +4177,34 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "KASPERL UND DIE GROSSMINIMUTTI",
+      "datum": "2027-01-14",
+      "beginn": "2027-01-14T17:00:00+01:00",
+      "ende": "2027-01-14T17:45:00+01:00",
+      "ort": "Kunsthaus Nexus, Black Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/kasperl-und-die-grossminimutti/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/kasperl-und-die-grossminimutti/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
+      "titel": "Kino | LIEBLINGSMENSCHEN",
+      "datum": "2027-01-14",
+      "beginn": "2027-01-14T20:00:00+01:00",
+      "ende": null,
+      "ort": "Kunsthaus Nexus, Black Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/kino-lieblingsmenschen/",
+      "quellen": [
+        "https://kunsthausnexus.com/event/kino-lieblingsmenschen/",
+        "https://kunsthausnexus.com/programm/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "titel": "Dutchweek Zell am See–Kaprun",
       "datum": "2027-01-15",
       "beginn": null,
@@ -4208,11 +4279,13 @@
       "titel": "ZERO WASTE",
       "datum": "2027-01-15",
       "beginn": "2027-01-15T20:00:00+01:00",
-      "ende": null,
-      "ort": "Kunsthaus Nexus, Saalfelden",
-      "quelle": "https://www.saalfelden-leogang.com/de/news-events/events/konzert-zero-waste_event_11939202",
+      "ende": "2027-01-15T22:00:00+01:00",
+      "ort": "Kunsthaus Nexus, Black Box, Saalfelden",
+      "quelle": "https://kunsthausnexus.com/event/konzert-zero-waste-oenm/",
       "quellen": [
-        "https://www.saalfelden-leogang.com/de/news-events/events/konzert-zero-waste_event_11939202"
+        "https://kunsthausnexus.com/event/konzert-zero-waste-oenm/",
+        "https://www.saalfelden-leogang.com/de/news-events/events/konzert-zero-waste_event_11939202",
+        "https://kunsthausnexus.com/programm/"
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": true,
@@ -4284,6 +4357,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
+    },
+    {
+      "titel": "Schneerallye (PZG)",
+      "datum": "2027-01-16",
+      "beginn": "2027-01-16T10:00:00+01:00",
+      "ende": "2027-01-16T17:00:00+01:00",
+      "ort": "Rauris",
+      "quelle": "https://pinzgau.landjugend.at/termin/schneerallye-pzg-238718",
+      "quellen": [
+        "https://pinzgau.landjugend.at/termin/schneerallye-pzg-238718",
+        "https://pinzgau.landjugend.at/termine"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Pinzgau Rookies Trophy",
@@ -6943,6 +7030,20 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Power Up: Forst (PZG)",
+      "datum": "2027-02-28",
+      "beginn": "2027-02-28T10:00:00+01:00",
+      "ende": "2027-02-28T12:00:00+01:00",
+      "ort": "Mooslehenweg 19, 5721 Piesendorf",
+      "quelle": "https://pinzgau.landjugend.at/termin/power-up-forst-pzg-239438",
+      "quellen": [
+        "https://pinzgau.landjugend.at/termin/power-up-forst-pzg-239438",
+        "https://pinzgau.landjugend.at/termine"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "titel": "Audi FIS Alpiner Skiweltcup – Herren-Super-G",
       "datum": "2027-02-28",
       "beginn": "2027-02-28T11:30:00+01:00",
@@ -8554,6 +8655,19 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "FC Pinzgau Saalfelden – TSV McDonald´s St. Johann",
+      "datum": "2027-03-27",
+      "beginn": null,
+      "ende": null,
+      "ort": "Goaßstall Arena, Saalfelden",
+      "quelle": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
+      "quellen": [
+        "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "White Pearl Mountain Days",
       "datum": "2027-03-27",
       "beginn": null,
@@ -9012,6 +9126,19 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "FC Pinzgau Saalfelden – SV Wals - Grünau",
+      "datum": "2027-04-06",
+      "beginn": null,
+      "ende": null,
+      "ort": "Goaßstall Arena, Saalfelden",
+      "quelle": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
+      "quellen": [
+        "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "Mogul Wednesday",
       "datum": "2027-04-07",
       "beginn": null,
@@ -9064,6 +9191,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": false,
       "kategorie": "Brauchtum"
+    },
+    {
+      "titel": "4er Cup und Reden (PZG)",
+      "datum": "2027-04-11",
+      "beginn": "2027-04-11T09:30:00+02:00",
+      "ende": "2027-04-11T16:00:00+02:00",
+      "ort": "Lofer",
+      "quelle": "https://pinzgau.landjugend.at/termin/4er-cup-und-reden-pzg-239439",
+      "quellen": [
+        "https://pinzgau.landjugend.at/termin/4er-cup-und-reden-pzg-239439",
+        "https://pinzgau.landjugend.at/termine"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Freeride Monday",
@@ -9128,6 +9269,19 @@
       "quelle": "https://www.kitzsteinhorn.at/de/service/news-events/events",
       "quellen": [
         "https://www.kitzsteinhorn.at/de/service/news-events/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "FC Pinzgau Saalfelden – Gurten",
+      "datum": "2027-04-17",
+      "beginn": null,
+      "ende": null,
+      "ort": "Goaßstall Arena, Saalfelden",
+      "quelle": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
+      "quellen": [
+        "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html"
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": false
@@ -9237,6 +9391,19 @@
         "https://www.saalfelden-leogang.com/de/news-events/events/yoga-festival-beats-berge_event_10609896"
       ],
       "beschreibung": "Veranstaltungszeitraum 29.04.–02.05.2027.",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "FC Pinzgau Saalfelden – UFC Hallein",
+      "datum": "2027-05-01",
+      "beginn": null,
+      "ende": null,
+      "ort": "Goaßstall Arena, Saalfelden",
+      "quelle": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
+      "quellen": [
+        "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html"
+      ],
+      "beschreibung": "",
       "uhrzeit_bekannt": false
     },
     {
@@ -9470,6 +9637,19 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "FC Pinzgau Saalfelden – SPG VORTUNA Bad Leonfelden / Schenkenfelden",
+      "datum": "2027-05-08",
+      "beginn": null,
+      "ende": null,
+      "ort": "Goaßstall Arena, Saalfelden",
+      "quelle": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
+      "quellen": [
+        "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "Kermes – Fest der Köstlichkeiten",
       "datum": "2027-05-08",
       "beginn": null,
@@ -9620,6 +9800,89 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Musik & Kultur"
+    },
+    {
+      "titel": "Agrar- und Genussolympiade (PZG)",
+      "datum": "2027-05-16",
+      "beginn": "2027-05-16T09:30:00+02:00",
+      "ende": "2027-05-16T13:00:00+02:00",
+      "ort": "Maishofen",
+      "quelle": "https://pinzgau.landjugend.at/termin/agrar-und-genussolympiade-pzg-239440",
+      "quellen": [
+        "https://pinzgau.landjugend.at/termin/agrar-und-genussolympiade-pzg-239440",
+        "https://pinzgau.landjugend.at/termine"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
+      "titel": "FC Pinzgau Saalfelden – SV Grödig",
+      "datum": "2027-05-22",
+      "beginn": null,
+      "ende": null,
+      "ort": "Goaßstall Arena, Saalfelden",
+      "quelle": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
+      "quellen": [
+        "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Sensenmähen (PZG)",
+      "datum": "2027-05-22",
+      "beginn": "2027-05-22T13:00:00+02:00",
+      "ende": "2027-05-22T17:00:00+02:00",
+      "ort": "Uttendorf",
+      "quelle": "https://pinzgau.landjugend.at/termin/sensenmaehen-pzg-239511",
+      "quellen": [
+        "https://pinzgau.landjugend.at/termin/sensenmaehen-pzg-239511",
+        "https://pinzgau.landjugend.at/termine"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
+      "titel": "18. Vespa Alp Days 2027",
+      "datum": "2027-06-03",
+      "beginn": "2027-06-03T08:00:00+02:00",
+      "ende": null,
+      "ort": "Stadtplatz, Zell am See",
+      "quelle": "https://www.zellamsee-kaprun.com/de/event/18-vespa-alp-days-2027~13793",
+      "quellen": [
+        "https://www.zellamsee-kaprun.com/de/event/18-vespa-alp-days-2027~13793",
+        "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
+      "titel": "Gipfeltreffen - Mountainbike Opening",
+      "datum": "2027-06-04",
+      "beginn": null,
+      "ende": null,
+      "ort": "Saalbach-Hinterglemm",
+      "quelle": "https://www.saalbach.com/de/events/gipfeltreffen-mountainbike-opening_e_385341",
+      "quellen": [
+        "https://www.saalbach.com/de/events/gipfeltreffen-mountainbike-opening_e_385341",
+        "https://www.saalbach.com/de/events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "18. Vespa Alp Days 2027",
+      "datum": "2027-06-04",
+      "beginn": "2027-06-04T08:00:00+02:00",
+      "ende": null,
+      "ort": "Stadtplatz, Zell am See",
+      "quelle": "https://www.zellamsee-kaprun.com/de/event/18-vespa-alp-days-2027~13793",
+      "quellen": [
+        "https://www.zellamsee-kaprun.com/de/event/18-vespa-alp-days-2027~13793",
+        "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
     }
   ]
 }

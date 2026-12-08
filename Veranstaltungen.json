@@ -5,9 +5,9 @@
   },
   "datum": "2026-12-08",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 618,
+  "anzahl": 629,
   "importiert_am": "2026-12-08",
-  "abdeckung": "Teilprüfung 08.12.2026: 166 registrierte URLs abgerufen, 11 ohne verwertbaren Text. Zusätzliche Quellenliste gelesen. Nexus-Folgeseite und konkrete Detailseiten zu Kinderkino DER FRECHSTE TROLL DER WELT sowie Fabio Wibmer Fanride geprüft und zwei Termine ergänzt. Gezielte Suche nach Fensterendtag und Absagen ohne weitere belegte Änderung. Keine vollständige systematische Prüfung aller Quellen und Monate erreicht. Wesentliche Lücken: dynamische TVB-/Gemeindekalender, vollständige Pagination, Spielpläne, PDFs und Facebook. Alle bisherigen künftigen Einträge innerhalb des Fensters erhalten.",
+  "abdeckung": "Teilprüfung 08.12.2026: 166 registrierte URLs abgerufen, 11 ohne verwertbaren Text. Zusätzliche Quellenliste gelesen. Nexus-Folgeseite und konkrete Detailseiten zu Kinderkino DER FRECHSTE TROLL DER WELT sowie Fabio Wibmer Fanride geprüft und zwei Termine ergänzt. Gezielte Suche nach Fensterendtag und Absagen ohne weitere belegte Änderung. Keine vollständige systematische Prüfung aller Quellen und Monate erreicht. Wesentliche Lücken: dynamische TVB-/Gemeindekalender, vollständige Pagination, Spielpläne, PDFs und Facebook. Alle bisherigen künftigen Einträge innerhalb des Fensters erhalten. Ergänzende Prüfung am 08.12.2026: 167 Registerseiten erneut versucht, 13 ohne verwertbaren Textabruf. Schmitten Genusswelten geprüft, elf datierte Kollektiv-Ost:West-Termine anhand der offiziellen Schmitten-Detailseite ergänzt.",
   "quellen": [
     {
       "url": "https://wasmachma.at/bezirk/zell-am-see/events",
@@ -446,7 +446,7 @@
     },
     {
       "url": "https://www.schmitten.at/de/Events",
-      "anzahl": 0,
+      "anzahl": 11,
       "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
     },
     {
@@ -842,7 +842,7 @@
     {
       "url": "https://genusswelt.schmitten.at/events",
       "anzahl": 0,
-      "status": "Öffentliche Eventübersicht der Schmitten Genusswelten. Im nächsten Import auf aktuelle Termine und Veranstaltungsjahr prüfen."
+      "status": "08.12.2026: Öffentlich abrufbar. Abruf zeigt Termine ohne eindeutig belegtes Veranstaltungsjahr; Abgleich mit offizieller Schmitten-Detailseite."
     }
   ],
   "veranstaltungen": [
@@ -2570,6 +2570,20 @@
       "uhrzeit_bekannt": true
     },
     {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2026-12-26",
+      "beginn": "2026-12-26T11:30:00+01:00",
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": true
+    },
+    {
       "titel": "Sternenschifffahrt mit der MS Schmittenhöhe",
       "datum": "2026-12-26",
       "beginn": "2026-12-26T13:30:00+01:00",
@@ -2841,6 +2855,20 @@
       "kategorie": "Märkte & Brauchtum"
     },
     {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2026-12-31",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "Freeride Beginner Day",
       "datum": "2026-12-31",
       "beginn": "2026-12-31T09:00:00+01:00",
@@ -3049,6 +3077,20 @@
         "https://www.kitzsteinhorn.at/de/service/news-events/events"
       ],
       "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-01-02",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
       "uhrzeit_bekannt": false
     },
     {
@@ -3381,6 +3423,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
+    },
+    {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-01-09",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": false
     },
     {
       "titel": "Freeride Monday",
@@ -4408,6 +4464,20 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-01-23",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "Die begnadigten Pädagogen",
       "datum": "2027-01-23",
       "beginn": "2027-01-23T13:00:00+01:00",
@@ -4917,6 +4987,20 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-01-30",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "Gschnaggatheater: Die dumme Augustine",
       "datum": "2027-01-30",
       "beginn": "2027-01-30T16:00:00+01:00",
@@ -5390,6 +5474,20 @@
         "https://www.kitzsteinhorn.at/de/service/news-events/events"
       ],
       "beschreibung": "Veranstaltungszeitraum 04.02.–08.02.2027.",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-02-06",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
       "uhrzeit_bekannt": false
     },
     {
@@ -6191,6 +6289,20 @@
       "kategorie": "Musik & Kultur"
     },
     {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-02-20",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "Kultkabarett „Dirndl sucht Gewand“",
       "datum": "2027-02-20",
       "beginn": "2027-02-20T20:00:00+01:00",
@@ -6532,6 +6644,20 @@
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "Veranstaltungszeitraum 27.02.–03.03.2027.",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-02-27",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
       "uhrzeit_bekannt": false
     },
     {
@@ -7385,6 +7511,20 @@
       "uhrzeit_bekannt": false
     },
     {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-03-13",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": false
+    },
+    {
       "titel": "Chasing Slopes Festival",
       "datum": "2027-03-14",
       "beginn": null,
@@ -7837,6 +7977,20 @@
         "https://www.saalbach.com/de/events"
       ],
       "beschreibung": "Veranstaltungszeitraum 19.03.–28.03.2027.",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2027-03-20",
+      "beginn": null,
+      "ende": null,
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
       "uhrzeit_bekannt": false
     },
     {

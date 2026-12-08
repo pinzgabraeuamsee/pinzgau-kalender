@@ -838,6 +838,11 @@
       "url": "https://www.tauernspakaprun.com/de/mehr/veranstaltungskalender?utm_source=chatgpt.com",
       "anzahl": 0,
       "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+    },
+    {
+      "url": "https://genusswelt.schmitten.at/events",
+      "anzahl": 0,
+      "status": "Öffentliche Eventübersicht der Schmitten Genusswelten. Im nächsten Import auf aktuelle Termine und Veranstaltungsjahr prüfen."
     }
   ],
   "veranstaltungen": [

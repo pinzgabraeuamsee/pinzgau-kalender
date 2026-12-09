@@ -1,921 +1,851 @@
 {
   "zeitraum": {
-    "von": "2026-12-08",
-    "bis": "2027-06-08"
+    "von": "2026-12-09",
+    "bis": "2027-06-09"
   },
-  "datum": "2026-12-08",
+  "datum": "2026-12-09",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 629,
-  "importiert_am": "2026-12-08",
-  "abdeckung": "Teilprüfung 08.12.2026: 166 registrierte URLs abgerufen, 11 ohne verwertbaren Text. Zusätzliche Quellenliste gelesen. Nexus-Folgeseite und konkrete Detailseiten zu Kinderkino DER FRECHSTE TROLL DER WELT sowie Fabio Wibmer Fanride geprüft und zwei Termine ergänzt. Gezielte Suche nach Fensterendtag und Absagen ohne weitere belegte Änderung. Keine vollständige systematische Prüfung aller Quellen und Monate erreicht. Wesentliche Lücken: dynamische TVB-/Gemeindekalender, vollständige Pagination, Spielpläne, PDFs und Facebook. Alle bisherigen künftigen Einträge innerhalb des Fensters erhalten. Ergänzende Prüfung am 08.12.2026: 167 Registerseiten erneut versucht, 13 ohne verwertbaren Textabruf. Schmitten Genusswelten geprüft, elf datierte Kollektiv-Ost:West-Termine anhand der offiziellen Schmitten-Detailseite ergänzt.",
+  "anzahl": 628,
+  "importiert_am": "2026-12-09",
+  "abdeckung": "Teilprüfung am 09.12.2026. 167 URLs aus JSON und ergänzender Quellenliste abgerufen, 14 ohne verwertbaren Text. Folgeseiten bei Zell am See-Kaprun und Kunsthaus Nexus angefragt. Gezielte Suche zu Schmitten, Absagen und Fensterende. Neue oder geänderte Schmitten-Termine anhand offizieller Detailseiten. Die veröffentlichte Absage des Wirkungskreises betrifft keinen Bestandsdatensatz. Dynamische Listen, Monatsansichten, Spielpläne und Detailseiten nicht flächendeckend ausgewertet. Künftiger Bestand innerhalb des Fensters erhalten.",
   "quellen": [
     {
       "url": "https://wasmachma.at/bezirk/zell-am-see/events",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender",
       "anzahl": 5,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.com/de/saalbach-zell-am-see/region-orte/veranstaltungen-in-maishofen.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.bruck-fusch.at/de/veranstaltungen/veranstaltungskalender",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalbach.com/de/events",
       "anzahl": 241,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events",
       "anzahl": 29,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.wildkogel-arena.at/de/events-aktuelles/veranstaltungen.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.uttendorf.com/veranstaltungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.hochkoenig.at/de/events-highlights/veranstaltungen/top-events-und-veranstaltungen-am-hochkoenig.html",
       "anzahl": 1,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zillertalarena.com/wald-koenigsleiten/der-ort/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee.eu/Leben_Freizeit/Kultur_Freizeit/Veranstaltungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.kaprun.gv.at/Buergerservice/Aktuelles/Veranstaltungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Unser_Maishofen/Veranstaltungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.bruck-grossglockner.at/Unser_Bruck/Ortsleben/Veranstaltungen/Veranstaltungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalbach.or.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden.eu/Leben_in_Saalfelden/Veranstaltungen",
       "anzahl": 1,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.meinbezirk.at/event/pinzgau",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.platzhirsch.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.salzburg24.at/news/salzburg/pinzgau/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.sn.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.sn.at/salzburg/pinzgau/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.svh.at/pinzgauer-woche/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.weekend.at/bundesland/salzburg",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.info/de/service/mittersiller-nachrichten.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.sbsshopping.at/sbs-journal",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.journalverlag.com/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.lohninghof.at/veranstaltungen-uebersicht/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://jeunesse.at/standorte/zell-am-see",
       "anzahl": 4,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zell-e.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://culturkreis.at/programm/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Theatergruppe_Maishofen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.burg-kaprun.at/events/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.museum-kaprun.at/veranstaltungen/",
       "anzahl": 1,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://kunsthausnexus.com/programm/",
       "anzahl": 18,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.museum-saalfelden.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://vogtturm.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.freiraum-kultur-leogang.com/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.theater-ecce.com/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.cinetheatro.com/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauriska.at/aktuelles-2/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.festivalhohetauern.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.bm-zellamsee.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.musik-kaprun.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://buergermusik-saalfelden.at/de",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.prozell.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.prozell.at/STERNENADVENT-MARKT/",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.stadtmarketing-saalfelden.at/de/Veranstaltungen-Aktionen",
       "anzahl": 2,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://pinzgau.landjugend.at/termine",
       "anzahl": 5,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.ek-zellereisbaeren.at/de/Aktuelles/Spielplan",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.alps.hockey/saison/spiele",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
       "anzahl": 6,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.fczellamsee.at/de/teams/kampfmannschaft/index.php",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/506/fc-kaprun/spielplan",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/476/sk-bruck/spielplan",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.skmfussball.training/spielplan",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/479/usc-saalbach-hinterglemm/spielplan",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.golf-zellamsee.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.brandlhof.com/golfurlaub/golfturniere/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://golf-urslautal.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://yachtclub-zell.at/RegattenUebersicht.html",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.skiclub-zellamsee.at/termine/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.skiclub-kaprun.at/de/termine/2026",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.schiklubsaalfelden.net/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.schiclub.net/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.skm.at/termine/",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://zellamsee.tennisplatz.info/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.ttc-saalfelden.at/kalender/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-sportklub.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.kcsaalfelden.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://pfarren-zellamsee.at/zellamsee/gottesdienste/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://pfarren-zellamsee.at/schuettdorf/gottesdienste/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://pfarren-zellamsee.at/thumersbach/gottesdienste/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre.kaprun.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre.kaprun.at/aktuelles/gottesdienste/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Gottesdienstordnung",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalbach.or.at/Gottesdienstordnung",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre-bruck.at/termine/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.edsbg.at/pfarre/st-georgen-pinzgau",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre-saalfelden.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.fusch.at/Unser_Fusch/Der_Ort/Religion/Gottesdienstordnungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.viehhofen.gv.at/Pfarrgemeinderat",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://pfarre-leogang.at/pfarrblatt-und-gottesdienstordnung/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre-mariaalm.at/index.php/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/terminvorschau--aktuelles",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/gottesdienste2/wann-und-wo",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/glaube--leben/gemeindebrief",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.schmitten.at/de/Events",
-      "anzahl": 11,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "anzahl": 15,
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen. Detailseiten für Ö3-Disco, Glemmerpower und Kollektiv Ost:West geprüft."
     },
     {
       "url": "https://www.kitzsteinhorn.at/de/service/news-events/events",
       "anzahl": 115,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Wochen-und-Eventprogramm",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.tonspurenamasitz.com/de",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Konzerte",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Sinne-Park",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.tonspurenamasitz.com/de/TONspur-trifft-Kulinarik",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events/almkultur",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.hochalmbahnen.at/de/winter/information/veranstaltungskalender",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.gletscherwelt-weissee.at/de/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.skialm-lofer.com/de/infos/veranstaltungen-lofer",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.skialm-lofer.com/de/neues-lofer-winter/die-besten-events",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.panoramabahn.at/de/top-veranstaltungen.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.panoramabahn.at/de/informationen-der-panoramabahn.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.kitzski.at/de/skigebiet-tirol/top-events-bei-kitzski-sei-dabei.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.kitzski.at/de/wandern-biken/sommer-events.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.facebook.com/prozell.at",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.facebook.com/gemeindesaalbach/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.zellamsee.eu/Leben_Freizeit/Kultur_Freizeit/Vereine",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.kaprun.at/de/kaprun/vereine",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Unser_Maishofen/Vereine",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden.at/Leben_in_Saalfelden/Vereine",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.sav-theater.at/index.php?article_id=36",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.hakzell.at/termine",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.hlpzell.at/termine",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.gymzell.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.gymnasium-saalfelden.at/service/termine",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.schigymnasium.at/aktuelles",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.htlsaalfelden.at/schule/allgemeines/terminkalender",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.hblw-saalfelden.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.lfs-bruck.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.bildung-sbg.gv.at/allgemeines/termine.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://musikum.at/de/musikschulen/musikum-zell-am-see-saalfelden/musikum-oeffne-dich/veranstaltungen-konzerte-klassenabende",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.volkshochschule.at/kurssuche/suche",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.volkshochschule.at/ueber-uns/bildungsnahversorgung/pinzgau",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.salzburgerbildungswerk.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.saalfelden.at/Bildungszentrum_4",
       "anzahl": 1,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://biblio-kaprun.bvoe.at/veranstaltungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/programmuebersicht/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/premieren/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/kino-anders/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/mein-erster-kinobesuch/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/veranstaltungskalender",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/wochenprogramm",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/special/thermenkalender",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.nationalparkzentrum.at/de/events-tagungen/veranstaltungen",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.kiwanis.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.kiwanis.at/clubprogramm/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://saalfelden.lions.at/de/veranstaltungen/clubtermine-oeffentlich.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://zell-am-see.lions.at/de/club/clubinformationen.html",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://kaprun.lions.at/de/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://mittersill.lions.at/de/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.at/Lions_Flohmarkt_2026",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://pinzgau.rotaract.at/de/agenda",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.rotary.at/bs/organisation/about-us",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://rotary.at/de/organisation/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.soroptimist.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://rollendeherzen.at/rollende-herzen-verteilen-statt-wegwerfen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.peercenter.at/veranstaltungen.php",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://termine.blut.at/",
       "anzahl": 0,
-      "status": "08.12.2026: Kein verwertbarer Direktabruf; künftigen Bestand erhalten."
+      "status": "Kein verwertbarer Direktabruf, künftiger Bestand erhalten."
     },
     {
       "url": "https://www.hilfswerk.at/salzburg/news-aktivitaeten/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.fpcc.at/de/events-termine",
       "anzahl": 9,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.congress-saalfelden.at/de/veranstaltungen-besuchen/veranstaltungskalender",
       "anzahl": 7,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.brandlhof.com/veranstaltungen/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.burg-kaprun.at/veranstaltungen-events/",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/dutchweek-winter",
       "anzahl": 8,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/fat-ice-race",
       "anzahl": 2,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/balloonalps",
       "anzahl": 9,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/event/ski-golf-world-championship~11495/1809669600",
       "anzahl": 4,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/event/line-dance-alpfestival~10698",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events/yoga-festival-beats-berge_event_10609896",
       "anzahl": 4,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.elements-outdoorsports.at/de/camps",
       "anzahl": 4,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.fpcc.at/de/events-termine?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.congress-saalfelden.at/de/veranstaltungen-besuchen/veranstaltungskalender?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.brandlhof.com/veranstaltungen/?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.nationalparkzentrum.at/de/events-tagungen/veranstaltungen?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.burg-kaprun.at/veranstaltungen-events/?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/veranstaltungskalender?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "08.12.2026: Übersichtstext erhalten; vollständige Detail- und Monatsabdeckung nicht bestätigt."
+      "status": "Textabruf mit Hinweisen auf 2027, vollständige Monatsabdeckung offen."
     },
     {
       "url": "https://genusswelt.schmitten.at/events",
       "anzahl": 0,
-      "status": "08.12.2026: Öffentlich abrufbar. Abruf zeigt Termine ohne eindeutig belegtes Veranstaltungsjahr; Abgleich mit offizieller Schmitten-Detailseite."
+      "status": "Textabruf erhalten, vollständige Monatsabdeckung offen."
     }
   ],
   "veranstaltungen": [
-    {
-      "titel": "Adventmarkt am Rathausplatz Saalfelden",
-      "datum": "2026-12-08",
-      "beginn": null,
-      "ende": null,
-      "ort": "Rathausplatz, Saalfelden",
-      "quelle": "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen",
-      "quellen": [
-        "https://www.uttendorf.com/de/winter/adventzauber_in_den_bergen"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": false,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Sternenadvent Markt am See",
-      "datum": "2026-12-08",
-      "beginn": null,
-      "ende": null,
-      "ort": "Stadtpark, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242",
-        "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte"
-      ],
-      "beschreibung": "Abweichende Beginnzeiten beim TVB: 14:00 Uhr in der Marktübersicht, 16:00 Uhr auf der Detailseite. Vor Besuch prüfen.",
-      "uhrzeit_bekannt": false,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Nationalparkadvent Mittersill",
-      "datum": "2026-12-08",
-      "beginn": "2026-12-08T14:00:00+01:00",
-      "ende": "2026-12-08T19:00:00+01:00",
-      "ort": "Stadtplatz, Mittersill",
-      "quelle": "https://www.mittersill.at/Mittersiller_Nationalpark_Adventmarkt",
-      "quellen": [
-        "https://www.mittersill.at/Mittersiller_Nationalpark_Adventmarkt",
-        "https://www.mittersill.at/Buergerservice/Aktuelles/Veranstaltungen"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Markt"
-    },
-    {
-      "titel": "Sternenschifffahrt mit der MS Schmittenhöhe",
-      "datum": "2026-12-08",
-      "beginn": "2026-12-08T15:00:00+01:00",
-      "ende": null,
-      "ort": "Esplanade, Zell am See",
-      "quelle": "https://www.schmitten.at/de/Events/Sternenschifffahrt_e_6124",
-      "quellen": [
-        "https://www.schmitten.at/de/Events/Sternenschifffahrt_e_6124"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true
-    },
-    {
-      "titel": "Sternenschifffahrt mit der MS Schmittenhöhe",
-      "datum": "2026-12-08",
-      "beginn": "2026-12-08T16:30:00+01:00",
-      "ende": null,
-      "ort": "Esplanade, Zell am See",
-      "quelle": "https://www.schmitten.at/de/Events/Sternenschifffahrt_e_6124",
-      "quellen": [
-        "https://www.schmitten.at/de/Events/Sternenschifffahrt_e_6124"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true
-    },
     {
       "titel": "Zeller Sternenadvent am Stadtplatz",
       "datum": "2026-12-09",
@@ -1275,6 +1205,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Märkte & Brauchtum"
+    },
+    {
+      "titel": "Ö3-Disco",
+      "datum": "2026-12-12",
+      "beginn": "2026-12-12T12:00:00+01:00",
+      "ende": "2026-12-12T17:00:00+01:00",
+      "ort": "Berghotel-Terrasse, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/OE3-Disco_e_6396",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/OE3-Disco_e_6396",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Nationalparkadvent Mittersill",
@@ -2490,6 +2434,20 @@
       "kategorie": "Sport"
     },
     {
+      "titel": "Glemmerpower",
+      "datum": "2026-12-25",
+      "beginn": "2026-12-25T11:00:00+01:00",
+      "ende": "2026-12-25T16:00:00+01:00",
+      "ort": "Sonnkogel Restaurant, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Glemmerpower_e_6404",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Glemmerpower_e_6404",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "Veröffentlichtes Veranstaltungsfenster. Die genaue Auftrittszeit folgt.",
+      "uhrzeit_bekannt": true
+    },
+    {
       "titel": "Sternenschifffahrt mit der MS Schmittenhöhe",
       "datum": "2026-12-25",
       "beginn": "2026-12-25T13:30:00+01:00",
@@ -2573,7 +2531,7 @@
       "titel": "Kollektiv Ost:West",
       "datum": "2026-12-26",
       "beginn": "2026-12-26T11:30:00+01:00",
-      "ende": null,
+      "ende": "2026-12-26T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -2855,20 +2813,6 @@
       "kategorie": "Märkte & Brauchtum"
     },
     {
-      "titel": "Kollektiv Ost:West",
-      "datum": "2026-12-31",
-      "beginn": null,
-      "ende": null,
-      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
-      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
-      "quellen": [
-        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
-        "https://www.schmitten.at/de/Events"
-      ],
-      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
-    },
-    {
       "titel": "Freeride Beginner Day",
       "datum": "2026-12-31",
       "beginn": "2026-12-31T09:00:00+01:00",
@@ -2912,6 +2856,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Sport"
+    },
+    {
+      "titel": "Kollektiv Ost:West",
+      "datum": "2026-12-31",
+      "beginn": "2026-12-31T11:30:00+01:00",
+      "ende": "2026-12-31T15:30:00+01:00",
+      "ort": "AreitLounge, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Sternenschifffahrt mit der MS Schmittenhöhe",
@@ -3082,8 +3040,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-01-02",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-01-02T11:30:00+01:00",
+      "ende": "2027-01-02T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -3091,7 +3049,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Neujahrskonzert",
@@ -3427,8 +3385,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-01-09",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-01-09T11:30:00+01:00",
+      "ende": "2027-01-09T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -3436,7 +3394,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Freeride Monday",
@@ -4466,8 +4424,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-01-23",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-01-23T11:30:00+01:00",
+      "ende": "2027-01-23T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -4475,7 +4433,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Die begnadigten Pädagogen",
@@ -4586,6 +4544,20 @@
       "beschreibung": "",
       "uhrzeit_bekannt": true,
       "kategorie": "Musik & Kultur"
+    },
+    {
+      "titel": "Glemmerpower",
+      "datum": "2027-01-24",
+      "beginn": "2027-01-24T11:00:00+01:00",
+      "ende": "2027-01-24T16:00:00+01:00",
+      "ort": "Sonnkogel Restaurant, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Glemmerpower_e_6404",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Glemmerpower_e_6404",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "Veröffentlichtes Veranstaltungsfenster. Die genaue Auftrittszeit folgt.",
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Avin Ahmadi, Lorenz Widauer & Albin Ormegard „Until we meet again“",
@@ -4989,8 +4961,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-01-30",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-01-30T11:30:00+01:00",
+      "ende": "2027-01-30T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -4998,7 +4970,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Gschnaggatheater: Die dumme Augustine",
@@ -5479,8 +5451,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-02-06",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-02-06T11:30:00+01:00",
+      "ende": "2027-02-06T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -5488,7 +5460,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "risk’n’fun NEXT LEVEL – Freeride Camp",
@@ -6291,8 +6263,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-02-20",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-02-20T11:30:00+01:00",
+      "ende": "2027-02-20T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -6300,7 +6272,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Kultkabarett „Dirndl sucht Gewand“",
@@ -6649,8 +6621,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-02-27",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-02-27T11:30:00+01:00",
+      "ende": "2027-02-27T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -6658,7 +6630,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Audi FIS Alpiner Skiweltcup – Herren-Abfahrt",
@@ -6714,6 +6686,20 @@
         "https://pinzgau.landjugend.at/termine"
       ],
       "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
+      "titel": "Glemmerpower",
+      "datum": "2027-02-28",
+      "beginn": "2027-02-28T11:00:00+01:00",
+      "ende": "2027-02-28T16:00:00+01:00",
+      "ort": "Sonnkogel Restaurant, Schmittenhöhe, Zell am See",
+      "quelle": "https://www.schmitten.at/de/Events/Glemmerpower_e_6404",
+      "quellen": [
+        "https://www.schmitten.at/de/Events/Glemmerpower_e_6404",
+        "https://www.schmitten.at/de/Events"
+      ],
+      "beschreibung": "Veröffentlichtes Veranstaltungsfenster. Die genaue Auftrittszeit folgt.",
       "uhrzeit_bekannt": true
     },
     {
@@ -7513,8 +7499,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-03-13",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-03-13T11:30:00+01:00",
+      "ende": "2027-03-13T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -7522,7 +7508,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Chasing Slopes Festival",
@@ -7982,8 +7968,8 @@
     {
       "titel": "Kollektiv Ost:West",
       "datum": "2027-03-20",
-      "beginn": null,
-      "ende": null,
+      "beginn": "2027-03-20T11:30:00+01:00",
+      "ende": "2027-03-20T15:30:00+01:00",
       "ort": "AreitLounge, Schmittenhöhe, Zell am See",
       "quelle": "https://www.schmitten.at/de/Events/Kollektiv-Ost-West_e_6402",
       "quellen": [
@@ -7991,7 +7977,7 @@
         "https://www.schmitten.at/de/Events"
       ],
       "beschreibung": "DJ-Set im Rahmen von Schmitten Sound.",
-      "uhrzeit_bekannt": false
+      "uhrzeit_bekannt": true
     },
     {
       "titel": "Dutchweek Saalbach",

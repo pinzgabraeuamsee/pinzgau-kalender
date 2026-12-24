@@ -1,987 +1,931 @@
 {
   "zeitraum": {
-    "von": "2026-12-23",
-    "bis": "2027-06-23"
+    "von": "2026-12-24",
+    "bis": "2027-06-24"
   },
-  "datum": "2026-12-23",
+  "datum": "2026-12-24",
   "zeitzone": "Europe/Vienna",
-  "anzahl": 613,
-  "importiert_am": "2026-12-23",
-  "abdeckung": "Teilprüfung am 23.12.2026. 176 Registerquellen einschließlich ergänzender Quellenliste abgefragt, davon 14 ohne verwertbaren Text. Folgeseiten, datierte Kalender und offizielle Veranstaltungsdetails geprüft. Dynamische Monatskalender und Spielpläne nur teilweise auswertbar. Abweichende Zeitangaben zum Frühlingskonzert in Mittersill und zum Maispielen nicht übernommen. Bestand im Fenster erhalten.",
+  "anzahl": 611,
+  "importiert_am": "2026-12-24",
+  "abdeckung": "Teilprüfung am 24.12.2026. 180 Registerquellen einschließlich ergänzender Quellenliste abgefragt, davon 13 ohne verwertbaren Text. Datierte Kalenderansicht und Details in Niedernsill, regionale Folgeseiten sowie Termin- und Absagensuche geprüft. Dynamische Monatskalender und Spielpläne nur teilweise auswertbar. Bestand im Fenster erhalten.",
   "quellen": [
     {
       "url": "https://wasmachma.at/bezirk/zell-am-see/events",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.com/de/saalbach-zell-am-see/region-orte/veranstaltungen-in-maishofen.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.bruck-fusch.at/de/veranstaltungen/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalbach.com/de/events",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.wildkogel-arena.at/de/events-aktuelles/veranstaltungen.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.uttendorf.com/veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.hochkoenig.at/de/events-highlights/veranstaltungen/top-events-und-veranstaltungen-am-hochkoenig.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zillertalarena.com/wald-koenigsleiten/der-ort/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee.eu/Leben_Freizeit/Kultur_Freizeit/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.kaprun.gv.at/Buergerservice/Aktuelles/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Unser_Maishofen/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.bruck-grossglockner.at/Unser_Bruck/Ortsleben/Veranstaltungen/Veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalbach.or.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden.eu/Leben_in_Saalfelden/Veranstaltungen",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.meinbezirk.at/event/pinzgau",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.platzhirsch.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.salzburg24.at/news/salzburg/pinzgau/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.sn.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.sn.at/salzburg/pinzgau/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.svh.at/pinzgauer-woche/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.weekend.at/bundesland/salzburg",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.info/de/service/mittersiller-nachrichten.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.sbsshopping.at/sbs-journal",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.journalverlag.com/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.lohninghof.at/veranstaltungen-uebersicht/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://jeunesse.at/standorte/zell-am-see",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zell-e.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://culturkreis.at/programm/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Theatergruppe_Maishofen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.burg-kaprun.at/events/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.museum-kaprun.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://kunsthausnexus.com/programm/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.museum-saalfelden.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://vogtturm.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.freiraum-kultur-leogang.com/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.theater-ecce.com/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.cinetheatro.com/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauriska.at/aktuelles-2/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.festivalhohetauern.at/",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.bm-zellamsee.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.musik-kaprun.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://buergermusik-saalfelden.at/de",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.prozell.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.prozell.at/STERNENADVENT-MARKT/",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.stadtmarketing-saalfelden.at/de/Veranstaltungen-Aktionen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://pinzgau.landjugend.at/termine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.ek-zellereisbaeren.at/de/Aktuelles/Spielplan",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.alps.hockey/saison/spiele",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.fc-pinzgau.at/mannschaften/kampfmannschaft.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.fczellamsee.at/de/teams/kampfmannschaft/index.php",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/506/fc-kaprun/spielplan",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/476/sk-bruck/spielplan",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.skmfussball.training/spielplan",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://ticker.ligaportal.at/mannschaft/479/usc-saalbach-hinterglemm/spielplan",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.golf-zellamsee.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.brandlhof.com/golfurlaub/golfturniere/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://golf-urslautal.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://yachtclub-zell.at/RegattenUebersicht.html",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.skiclub-zellamsee.at/termine/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.skiclub-kaprun.at/de/termine/2026",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.schiklubsaalfelden.net/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.schiclub.net/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.skm.at/termine/",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://zellamsee.tennisplatz.info/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.ttc-saalfelden.at/kalender/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-sportklub.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.kcsaalfelden.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://pfarren-zellamsee.at/zellamsee/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://pfarren-zellamsee.at/schuettdorf/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://pfarren-zellamsee.at/thumersbach/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre.kaprun.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre.kaprun.at/aktuelles/gottesdienste/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Gottesdienstordnung",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalbach.or.at/Gottesdienstordnung",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre-bruck.at/termine/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.edsbg.at/pfarre/st-georgen-pinzgau",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.pfarre-saalfelden.at/",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.fusch.at/Unser_Fusch/Der_Ort/Religion/Gottesdienstordnungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.viehhofen.gv.at/Pfarrgemeinderat",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://pfarre-leogang.at/pfarrblatt-und-gottesdienstordnung/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.pfarre-mariaalm.at/index.php/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/terminvorschau--aktuelles",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/gottesdienste2/wann-und-wo",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.evangelisch-im-pinzgau.at/glaube--leben/gemeindebrief",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.schmitten.at/de/Events",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.kitzsteinhorn.at/de/service/news-events/events",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Wochen-und-Eventprogramm",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.tonspurenamasitz.com/de",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Konzerte",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/Sinne-Park",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.tonspurenamasitz.com/de/TONspur-trifft-Kulinarik",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events/almkultur",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.hochalmbahnen.at/de/winter/information/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.gletscherwelt-weissee.at/de/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.skialm-lofer.com/de/infos/veranstaltungen-lofer",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.skialm-lofer.com/de/neues-lofer-winter/die-besten-events",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.panoramabahn.at/de/top-veranstaltungen.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.panoramabahn.at/de/informationen-der-panoramabahn.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.kitzski.at/de/skigebiet-tirol/top-events-bei-kitzski-sei-dabei.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.kitzski.at/de/wandern-biken/sommer-events.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.facebook.com/prozell.at",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.facebook.com/gemeindesaalbach/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee.eu/Leben_Freizeit/Kultur_Freizeit/Vereine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.kaprun.at/de/kaprun/vereine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.maishofen.at/Unser_Maishofen/Vereine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden.at/Leben_in_Saalfelden/Vereine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.sav-theater.at/index.php?article_id=36",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.hakzell.at/termine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.hlpzell.at/termine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.gymzell.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.gymnasium-saalfelden.at/service/termine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.schigymnasium.at/aktuelles",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.htlsaalfelden.at/schule/allgemeines/terminkalender",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.hblw-saalfelden.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.lfs-bruck.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.bildung-sbg.gv.at/allgemeines/termine.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://musikum.at/de/musikschulen/musikum-zell-am-see-saalfelden/musikum-oeffne-dich/veranstaltungen-konzerte-klassenabende",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.volkshochschule.at/kurssuche/suche",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.volkshochschule.at/ueber-uns/bildungsnahversorgung/pinzgau",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.salzburgerbildungswerk.at/",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.saalfelden.at/Bildungszentrum_4",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://biblio-kaprun.bvoe.at/veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/programmuebersicht/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/premieren/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/kino-anders/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://bruck.dieselkino.at/attraktionen/mein-erster-kinobesuch/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/wochenprogramm",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/special/thermenkalender",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.nationalparkzentrum.at/de/events-tagungen/veranstaltungen",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.kiwanis.at/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.kiwanis.at/clubprogramm/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://saalfelden.lions.at/de/veranstaltungen/clubtermine-oeffentlich.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://zell-am-see.lions.at/de/club/clubinformationen.html",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://kaprun.lions.at/de/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://mittersill.lions.at/de/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.at/Lions_Flohmarkt_2026",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://pinzgau.rotaract.at/de/agenda",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.rotary.at/bs/organisation/about-us",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://rotary.at/de/organisation/",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://zellamsee.soroptimist.at/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://rollendeherzen.at/rollende-herzen-verteilen-statt-wegwerfen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.peercenter.at/veranstaltungen.php",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://termine.blut.at/",
       "anzahl": 0,
-      "status": "Kein verwertbarer öffentlicher Textabruf am 23.12.2026."
+      "status": "Kein verwertbarer öffentlicher Textabruf am 24.12.2026."
     },
     {
       "url": "https://www.hilfswerk.at/salzburg/news-aktivitaeten/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.fpcc.at/de/events-termine",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.congress-saalfelden.at/de/veranstaltungen-besuchen/veranstaltungskalender",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.brandlhof.com/veranstaltungen/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.burg-kaprun.at/veranstaltungen-events/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/dutchweek-winter",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/fat-ice-race",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/balloonalps",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/event/ski-golf-world-championship~11495/1809669600",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/event/line-dance-alpfestival~10698",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.saalfelden-leogang.com/de/news-events/events/yoga-festival-beats-berge_event_10609896",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.elements-outdoorsports.at/de/camps",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.fpcc.at/de/events-termine?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.congress-saalfelden.at/de/veranstaltungen-besuchen/veranstaltungskalender?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.brandlhof.com/veranstaltungen/?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.nationalparkzentrum.at/de/events-tagungen/veranstaltungen?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.burg-kaprun.at/veranstaltungen-events/?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.tauernspakaprun.com/de/mehr/veranstaltungskalender?utm_source=chatgpt.com",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://genusswelt.schmitten.at/events",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.blasmusik-pinzgau.at/news-und-wissenswertes/termine-und-aktuelles/",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.zellamsee-kaprun.com/de/events/line-dance-alpfestival/programm",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://gemmaaussi.at/veranstaltungen-kurse/ride-like-a-girl-frauen-mtb-mental-camp-saalbach-hinterglemm-2027-06-18",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.megamarsch.de/mittersill",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.at/Megamarsch_50_12",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.at/Festival_Mittersill_-_Neujahrskonzert_1",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.at/1_Oberpinzgauer_Rauhnacht",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.eishockey.at/game-center/alps/team/3324?runde=21950&saison=21947",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://leogang.at/Kulturverein_Freiraum_2",
       "anzahl": 0,
-      "status": "Öffentlicher Textabruf am 23.12.2026. Monatsabdeckung offen."
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.mittersill.at/Familienkonzert_Tauern-Blasorchester_Mittersill_3",
-      "anzahl": 1,
-      "status": "Gemeindedetail am 23.12.2026 geprüft."
+      "anzahl": 0,
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.niedernsill.salzburg.at/Brandhuber_Sara",
-      "anzahl": 1,
-      "status": "Gemeindedetail am 23.12.2026 geprüft."
+      "anzahl": 0,
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.niedernsill.salzburg.at/Ensemble_Vielfalt_3",
-      "anzahl": 1,
-      "status": "Gemeindedetail am 23.12.2026 geprüft."
+      "anzahl": 0,
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
     },
     {
       "url": "https://www.niedernsill.salzburg.at/Ensemble_Vielfalt_4",
+      "anzahl": 0,
+      "status": "Öffentlicher Textabruf am 24.12.2026. Monatsabdeckung offen."
+    },
+    {
+      "url": "https://www.niedernsill.salzburg.at/Discozelt_der_Planitzerteufeln_1",
       "anzahl": 1,
-      "status": "Gemeindedetail am 23.12.2026 geprüft."
+      "status": "Gemeindekalender und Detaillink geprüft."
+    },
+    {
+      "url": "https://www.niedernsill.salzburg.at/DA_KOFLA",
+      "anzahl": 1,
+      "status": "Gemeindekalender und Detaillink geprüft."
+    },
+    {
+      "url": "https://www.niedernsill.salzburg.at/Fronleichnamsumzug_und_Fruehschoppen_im_Pfarrhof",
+      "anzahl": 1,
+      "status": "Gemeindekalender und Detaillink geprüft."
     }
   ],
   "veranstaltungen": [
-    {
-      "titel": "Eiskletterkurs – Schnuppertag",
-      "datum": "2026-12-23",
-      "beginn": "2026-12-23T08:30:00+01:00",
-      "ende": "2026-12-23T15:00:00+01:00",
-      "ort": "Talschluss Parkplatz Lengau, Hinterglemm",
-      "quelle": "https://www.saalbach.com/de/events/eiskletterkurs-schnuppertag_e_364400",
-      "quellen": [
-        "https://www.saalbach.com/de/events/eiskletterkurs-schnuppertag_e_364400",
-        "https://www.saalbach.com/de/events"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Sport"
-    },
-    {
-      "titel": "Langlauf Schnuppertraining",
-      "datum": "2026-12-23",
-      "beginn": "2026-12-23T13:00:00+01:00",
-      "ende": null,
-      "ort": "Nordic Park Ritzensee, Saalfelden",
-      "quelle": "https://www.saalfelden-leogang.com/de/news-events/events/langlauf-schnuppertraining_event_9874536",
-      "quellen": [
-        "https://www.saalfelden-leogang.com/de/news-events/events/langlauf-schnuppertraining_event_9874536",
-        "https://www.saalfelden-leogang.com/de/news-events/events"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Sport"
-    },
-    {
-      "titel": "Zeller Sternenadvent am Stadtplatz",
-      "datum": "2026-12-23",
-      "beginn": "2026-12-23T15:00:00+01:00",
-      "ende": "2026-12-23T21:00:00+01:00",
-      "ort": "Stadtplatz, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/events/sternenadvent/adventmaerkte"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Sternenadvent Markt am See",
-      "datum": "2026-12-23",
-      "beginn": "2026-12-23T16:00:00+01:00",
-      "ende": "2026-12-23T20:00:00+01:00",
-      "ort": "Stadtpark, Zell am See",
-      "quelle": "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242",
-      "quellen": [
-        "https://www.zellamsee-kaprun.com/de/event/sternenadvent-markt-am-see~11242"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true,
-      "kategorie": "Märkte & Brauchtum"
-    },
-    {
-      "titel": "Weihnachtskonzert der TMK Saalbach-Hinterglemm",
-      "datum": "2026-12-23",
-      "beginn": "2026-12-23T20:00:00+01:00",
-      "ende": null,
-      "ort": "Pfarrkirche Saalbach, Saalbach",
-      "quelle": "https://www.blasmusik-pinzgau.at/news-und-wissenswertes/termine-und-aktuelles/",
-      "quellen": [
-        "https://www.blasmusik-pinzgau.at/news-und-wissenswertes/termine-und-aktuelles/"
-      ],
-      "beschreibung": "",
-      "uhrzeit_bekannt": true
-    },
     {
       "titel": "Freeride Beginner Day",
       "datum": "2026-12-24",
@@ -9007,6 +8951,32 @@
       "uhrzeit_bekannt": true
     },
     {
+      "datum": "2027-05-22",
+      "titel": "Discozelt der Planitzerteufeln",
+      "ort": "Freizeitgelände, Niedernsill",
+      "beginn": "2027-05-22T19:00:00+02:00",
+      "ende": null,
+      "quelle": "https://www.niedernsill.salzburg.at/Discozelt_der_Planitzerteufeln_1",
+      "quellen": [
+        "https://www.niedernsill.salzburg.at/Discozelt_der_Planitzerteufeln_1"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
+      "datum": "2027-05-22",
+      "titel": "DA KOFLA",
+      "ort": "Kulturzentrum Samerstall, Niedernsill",
+      "beginn": "2027-05-22T19:30:00+02:00",
+      "ende": null,
+      "quelle": "https://www.niedernsill.salzburg.at/DA_KOFLA",
+      "quellen": [
+        "https://www.niedernsill.salzburg.at/DA_KOFLA"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": true
+    },
+    {
       "titel": "101 Jahre TMK Piesendorf",
       "datum": "2027-05-23",
       "beginn": null,
@@ -9028,6 +8998,19 @@
       "quelle": "https://www.blasmusik-pinzgau.at/news-und-wissenswertes/termine-und-aktuelles/",
       "quellen": [
         "https://www.blasmusik-pinzgau.at/news-und-wissenswertes/termine-und-aktuelles/"
+      ],
+      "beschreibung": "",
+      "uhrzeit_bekannt": false
+    },
+    {
+      "datum": "2027-05-27",
+      "titel": "Fronleichnamsumzug und Frühschoppen im Pfarrhof",
+      "ort": "Pfarrhof, Niedernsill",
+      "beginn": null,
+      "ende": null,
+      "quelle": "https://www.niedernsill.salzburg.at/Fronleichnamsumzug_und_Fruehschoppen_im_Pfarrhof",
+      "quellen": [
+        "https://www.niedernsill.salzburg.at/Fronleichnamsumzug_und_Fruehschoppen_im_Pfarrhof"
       ],
       "beschreibung": "",
       "uhrzeit_bekannt": false
